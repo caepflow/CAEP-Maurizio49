@@ -1,0 +1,17 @@
+id: 604e6f60-6f1c-4fc4-849e-7d7801b79864
+name: Application
+type: application
+description: Application layer
+author: CodeArchitects
+namespace: Ca.CaepFlow
+modelNamespace: Ca.CaepFlow.Model
+rootNamespace: Ca.CaepFlow.Containers
+baseApiUrl: ca/caepflow
+isFederable: true
+interactions:
+- type: domain
+  targetId: 7547dd78-2ae2-41f3-9efb-077fecdcfc7e
+  level: container
+- type: service
+  targetId: 4215423b-ae92-4107-a78b-6a735027aa5f
+  level: container
